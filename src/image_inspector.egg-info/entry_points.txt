@@ -1,0 +1,2 @@
+[console_scripts]
+image-inspector = image_inspector.cli:main
